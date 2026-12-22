@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美麻花星空九一传剧_原创传剧观看与剧情解析_麻花星空系列品牌官网</title>
+<meta name="description" content="天美麻花星空九一传剧品牌官网，提供原创传剧在线观看、剧情解析、角色解读、幕后花絮与创作者访谈，定期更新麻花星空系列新剧与精选合集。">
+<meta name="keywords" content="天美麻花星空九一传剧,麻花星空,传剧,剧情解析,原创短剧">
+<meta property="og:title" content="天美麻花星空九一传剧_原创传剧观看与剧情解析">
+<meta property="og:description" content="天美麻花星空九一传剧品牌官网，原创传剧在线观看、剧情解析、角色解读与幕后花絮定期更新。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#161d3a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --ink:#161d3a;
+    --ink-soft:#2b3559;
+    --brand:#3b4fd8;
+    --brand-2:#7a5cf0;
+    --accent:#f2b840;
+    --paper:#f4f6fc;
+    --card:#ffffff;
+    --text:#22283d;
+    --muted:#5d6786;
+    --line:#dde3f3;
+    --shadow:0 10px 30px rgba(22,29,58,.09);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--text);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:clamp(15px,.95rem + .2vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus{text-decoration:underline;outline-offset:3px;}
+  h1,h2,h3,h4{line-height:1.35;color:var(--ink);margin:0 0 .6em;}
+  h2{font-size:clamp(1.4rem,1.15rem + 1vw,2rem);}
+  h3{font-size:clamp(1.05rem,.95rem + .4vw,1.25rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+  .skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;}
+  .skip:focus{left:8px;top:8px;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(22,29,58,.94);
+    backdrop-filter:blur(10px);
+    color:#fff;
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+  .logo{
+    font-weight:800;font-size:1.02rem;letter-spacing:.02em;color:#fff;
+    display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo .dot{
+    width:26px;height:26px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,var(--accent),var(--brand-2) 60%,var(--brand));
+    box-shadow:0 0 0 2px rgba(255,255,255,.14);
+  }
+  .nav-toggle{
+    display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.35);
+    color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:.95rem;cursor:pointer;
+  }
+  nav.mainnav{margin-left:auto;}
+  nav.mainnav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;}
+  nav.mainnav a{
+    color:#d9e0f7;padding:.45rem .75rem;border-radius:9px;font-size:.94rem;display:block;text-decoration:none;
+    transition:background .2s,color .2s;
+  }
+  nav.mainnav a:hover,nav.mainnav a:focus{background:rgba(255,255,255,.12);color:#fff;}
+  nav.mainnav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(circle at 82% 12%,rgba(122,92,240,.5),transparent 55%),
+      radial-gradient(circle at 12% 88%,rgba(242,184,64,.28),transparent 50%),
+      linear-gradient(160deg,#161d3a 0%,#243066 55%,#1b2450 100%);
+    color:#eef1ff;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:radial-gradient(rgba(255,255,255,.35) 1px,transparent 1px);
+    background-size:46px 46px;opacity:.16;pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;position:relative;z-index:1;}
+  .hero h1{color:#fff;font-size:clamp(1.7rem,1.2rem + 2.2vw,2.7rem);margin-bottom:.5em;}
+  .hero .lead{font-size:clamp(1rem,.95rem + .3vw,1.12rem);color:#c9d2f2;max-width:46em;}
+  .badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem;padding:0;list-style:none;}
+  .badges li{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+    padding:.28rem .7rem;border-radius:999px;font-size:.82rem;color:#e5eaff;
+  }
+  .cta-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+  .btn{
+    display:inline-block;border-radius:12px;padding:.72rem 1.25rem;font-weight:600;cursor:pointer;
+    border:1px solid transparent;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+    text-decoration:none;
+  }
+  .btn-primary{background:var(--accent);color:#22283d;}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(242,184,64,.35);text-decoration:none;}
+  .btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4);color:#fff;}
+  .btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none;}
+  .hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.38);}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+  /* sections */
+  section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+  .sec-head{max-width:48em;margin-bottom:1.6rem;}
+  .sec-head .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.14em;color:var(--brand);
+    font-weight:700;text-transform:uppercase;margin-bottom:.4rem;
+  }
+  .cards{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(22,29,58,.14);border-color:#c6d0f0;}
+  .card h3{margin-bottom:.45rem;}
+  .card p{color:var(--muted);margin-bottom:0;}
+  .card .tag{display:inline-block;font-size:.76rem;color:var(--brand);background:#eef1ff;border-radius:8px;padding:.15rem .55rem;margin-bottom:.6rem;}
+
+  /* filter / search */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem;}
+  .searchbox{
+    flex:1 1 240px;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:.5rem .8rem;box-shadow:var(--shadow);
+  }
+  .searchbox input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--text);}
+  .searchbox:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,79,216,.14);}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin:0;padding:0;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:.35rem .85rem;font-size:.86rem;cursor:pointer;transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .result-note{font-size:.86rem;color:var(--muted);margin-bottom:1rem;}
+  .empty{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:12px;color:var(--muted);background:#fff;}
+
+  /* episode / production grid */
+  .shows{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+  .show{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    box-shadow:var(--shadow);display:flex;flex-direction:column;
+    transition:transform .2s,box-shadow .2s;
+  }
+  .show:hover{transform:translateY(-5px);box-shadow:0 20px 44px rgba(22,29,58,.15);}
+  .show figure{margin:0;overflow:hidden;background:#e8ecfa;}
+  .show figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+  .show:hover figure img{transform:scale(1.05);}
+  .show-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .show-body h3{margin:0;}
+  .show-body p{color:var(--muted);font-size:.93rem;margin:0;}
+  .meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.8rem;color:var(--muted);}
+  .meta span{background:#f1f4fd;border-radius:8px;padding:.12rem .5rem;}
+  .show-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap;}
+  .act{
+    border:1px solid var(--line);background:#fff;border-radius:10px;padding:.35rem .7rem;
+    font-size:.84rem;color:var(--ink-soft);cursor:pointer;transition:.18s;display:inline-flex;align-items:center;gap:.35rem;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand);}
+  .act.is-on{background:#fff3dc;border-color:var(--accent);color:#8a5b00;}
+  .act.liked{background:#e9edff;border-color:var(--brand);color:var(--brand);}
+
+  /* featured story */
+  .feature{
+    display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.2rem,3vw,2rem);
+    box-shadow:var(--shadow);
+  }
+  .feature img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+  /* faq */
+  .faq{display:grid;gap:.8rem;max-width:56em;}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem;
+    box-shadow:0 4px 14px rgba(22,29,58,.05);
+  }
+  details[open]{border-color:#c6d0f0;}
+  summary{cursor:pointer;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;}
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";color:var(--brand);font-weight:700;font-size:1.1rem;line-height:1;}
+  details[open] summary::after{content:"–";}
+  details p{margin:.7rem 0 0;color:var(--muted);}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;text-align:center;box-shadow:var(--shadow);}
+  .stat b{display:block;font-size:clamp(1.4rem,1.1rem + .9vw,1.9rem);color:var(--brand);}
+  .stat span{font-size:.85rem;color:var(--muted);}
+
+  /* footer */
+  footer.site{background:#111731;color:#b7c1e4;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+  footer.site h4{color:#fff;font-size:1rem;}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;}
+  footer.site a{color:#b7c1e4;}
+  footer.site a:hover{color:#fff;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8d99c2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+  /* floating tools */
+  .floats{position:fixed;right:16px;bottom:18px;display:grid;gap:.55rem;z-index:60;}
+  .round{
+    width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);
+    display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);font-size:1rem;transition:.2s;
+  }
+  .round:hover{background:var(--brand);color:#fff;border-color:var(--brand);transform:translateY(-2px);}
+  .round.hidden{opacity:0;pointer-events:none;}
+
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:#161d3a;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  .modal-backdrop{
+    position:fixed;inset:0;background:rgba(12,16,36,.55);display:none;place-items:center;z-index:90;padding:1rem;
+  }
+  .modal-backdrop.open{display:grid;}
+  .modal{
+    background:#fff;border-radius:18px;padding:1.4rem;width:min(520px,94vw);box-shadow:0 26px 70px rgba(0,0,0,.35);
+    max-height:86vh;overflow:auto;
+  }
+  .modal h3{margin-top:0;}
+  .modal label{display:block;font-size:.88rem;color:var(--muted);margin:.7rem 0 .25rem;}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;font:inherit;font-size:.92rem;color:var(--text);
+  }
+  .modal textarea{min-height:96px;resize:vertical;}
+  .modal input:focus,.modal textarea:focus{outline:2px solid rgba(59,79,216,.35);border-color:var(--brand);}
+  .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+  .btn-close{background:#eef1ff;color:var(--ink-soft);border-color:var(--line);}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .feature{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block;}
+    nav.mainnav{width:100%;margin-left:0;max-height:0;overflow:hidden;transition:max-height .3s ease;}
+    nav.mainnav.open{max-height:60vh;}
+    nav.mainnav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .7rem;}
+    nav.mainnav a{padding:.6rem .7rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition-duration:.001ms !important;animation-duration:.001ms !important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <span class="logo"><span class="dot" aria-hidden="true"></span>天美麻花星空九一传剧</span>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#main" aria-current="true">首页</a></li>
+        <li><a href="#shows">剧集</a></li>
+        <li><a href="#feature">本期主推</a></li>
+        <li><a href="#news">动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>天美麻花星空九一传剧：把星光写进故事的原创传剧世界</h1>
+        <p class="lead">天美麻花星空九一传剧是一家专注原创短篇传剧的内容品牌，以“九一”分幕节奏讲述都市、星空与人心交织的短篇故事。从剧本孵化、拍摄制作到在线观看与剧情解析，我们为观众提供完整的传剧体验。</p>
+        <ul class="badges">
+          <li>原创剧本孵化</li>
+          <li>九一分幕结构</li>
+          <li>每周更新</li>
+          <li>剧情解析专栏</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#shows">查看在播传剧</a>
+          <a class="btn btn-ghost" href="#feature">阅读本期主推</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1000&q=70" alt="天美麻花星空九一传剧品牌主视觉：夜空星轨映照下的城市剧场">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">关于品牌</span>
+        <h2 id="about-title">天美麻花星空九一传剧，如何定义一部好传剧</h2>
+        <p>天美麻花星空九一传剧坚持“短、精、回味长”的创作原则。我们把一部传剧拆成九个段落与一个收尾回声，让每一集都拥有独立的情绪高潮，同时在整体结构上保持线索闭合。品牌也因此得名“星空九一”，它既是一种叙事方法，也是对观众耐心的一种尊重。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">叙事方法</span>
+          <h3>九一分幕的节奏控制</h3>
+          <p>每部传剧采用九个推进段加一个回声段的固定结构，帮助观众在碎片化时间里也能完整理解人物动机与情感转折，避免情节空转。</p>
+        </article>
+        <article class="card">
+          <span class="tag">制作标准</span>
+          <h3>实景与光影并重</h3>
+          <p>天美麻花星空九一传剧坚持实景拍摄优先，以自然光与夜景星轨作为叙事元素，让画面本身参与讲述，而非仅仅充当背景装饰。</p>
+        </article>
+        <article class="card">
+          <span class="tag">观众陪伴</span>
+          <h3>每晚八点的固定更新</h3>
+          <p>我们保持每晚八点更新一部传剧的节奏，并在更新后同步发布剧情解析与角色笔记，让观众看完正片之后还有可继续讨论的内容。</p>
+        </article>
+        <article class="card">
+          <span class="tag">创作者生态</span>
+          <h3>开放投稿与联合孵化</h3>
+          <p>天美麻花星空九一传剧面向新人编剧开放投稿入口，入选作品可获得剧本打磨、拍摄制作与上线推广的完整支持。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="shows" aria-labelledby="shows-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">在播与精选</span>
+        <h2 id="shows-title">天美麻花星空九一传剧近期作品</h2>
+        <p>以下为品牌当前主推的原创传剧，可按题材筛选或直接搜索剧名。每部作品均标注分幕数量、更新节奏与观众收藏热度，方便你快速找到想看的故事。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="searchbox">
+          <label for="search" class="visually-hidden" style="position:absolute;left:-9999px;">搜索传剧</label>
+          <input id="search" type="search" placeholder="搜索剧名、题材或关键词，例如：星空、都市、九一" autocomplete="off">
+        </div>
+        <ul class="chips" id="chips" role="group" aria-label="题材筛选">
+          <li><button class="chip" data-cat="all" aria-pressed="true">全部</button></li>
+          <li><button class="chip" data-cat="都市" aria-pressed="false">都市</button></li>
+          <li><button class="chip" data-cat="星空" aria-pressed="false">星空</button></li>
+          <li><button class="chip" data-cat="悬疑" aria-pressed="false">悬疑</button></li>
+          <li><button class="chip" data-cat="治愈" aria-pressed="false">治愈</button></li>
+        </ul>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共找到 6 部传剧</p>
+
+      <div class="shows" id="showList">
+        <article class="show" data-cat="星空" data-key="星轨回声 夜空 传剧 九一">
+          <figure><img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=800&q=70" alt="传剧《星轨回声》剧照：城市高楼之上的银河与天台对白"></figure>
+          <div class="show-body">
+            <h3>星轨回声</h3>
+            <div class="meta"><span>星空</span><span>九一分幕</span><span>已上线</span></div>
+            <p>一位失业的天文台记录员与一名夜班出租车司机，在连续九个夜晚通过同一段星轨记录交换心事，最后一段回声揭开两人早已相识的真相。</p>
+            <div class="show-actions">
+              <button class="act like" data-count="1268">❤ 喜欢 <b>1268</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="都市" data-key="第九盏路灯 都市 传剧 夜行">
+          <figure><img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=800&q=70" alt="传剧《第九盏路灯》剧照：夜晚街道上亮起的成排路灯"></figure>
+          <div class="show-body">
+            <h3>第九盏路灯</h3>
+            <div class="meta"><span>都市</span><span>九一分幕</span><span>更新至第4段</span></div>
+            <p>一条正在改造的老街，九个夜晚，九次偶遇。第九盏路灯下，一位街角修表匠替陌生人保守了一个关于归乡的秘密。</p>
+            <div class="show-actions">
+              <button class="act like" data-count="894">❤ 喜欢 <b>894</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="悬疑" data-key="一页失窃的剧本 悬疑 传剧 剧场">
+          <figure><img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70" alt="传剧《一页失窃的剧本》剧照：剧场舞台灯光下的空座椅"></figure>
+          <div class="show-body">
+            <h3>一页失窃的剧本</h3>
+            <div class="meta"><span>悬疑</span><span>九一分幕</span><span>已完结</span></div>
+            <p>排练厅里丢了一页剧本，之后每次走位都会多出一句没人写过的台词。九段推理之后，真正被偷走的并不是纸，而是一段记忆。</p>
+            <div class="show-actions">
+              <button class="act like" data-count="1503">❤ 喜欢 <b>1503</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="治愈" data-key="天台上的九句话 治愈 传剧 邻里">
+          <figure><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="传剧《天台上的九句话》剧照：傍晚天台上的邻里围坐交谈"></figure>
+          <div class="show-body">
+            <h3>天台上的九句话</h3>
+            <div class="meta"><span>治愈</span><span>九一分幕</span><span>已上线</span></div>
+            <p>六户邻居的天台约定：每晚每人只说一句话。九夜之后，一直沉默的独居老人说出了让全场安静的那第十句。</p>
+            <div class="show-actions">
+              <button class="act like" data-count="733">❤ 喜欢 <b>733</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="星空" data-key="流星登记处 星空 传剧 愿望">
+          <figure><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="传剧《流星登记处》剧照：从太空视角俯瞰地球边缘的蓝色光晕"></figure>
+          <div class="show-body">
+            <h3>流星登记处</h3>
+            <div class="meta"><span>星空</span><span>九一分幕</span><span>更新至第7段</span></div>
+            <p>一个只在流星夜营业的小窗口，替人登记来不及说出的愿望。第九位客人登记完愿望后，窗口前的名字却成了空白。</p>
+            <div class="show-actions">
+              <button class="act like" data-count="1102">❤ 喜欢 <b>1102</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="都市" data-key="末班地铁第九节 都市 传剧 通勤">
+          <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="传剧《末班地铁第九节》剧照：夜色山谷中的星点与远方灯光"></figure>
+          <div class="show-body">
+            <h3>末班地铁第九节</h3>
+            <div class="meta"><span>都市</span><span>九一分幕</span><span>已上线</span></div>
+            <p>最后一班地铁的第九节车厢里，五个陌生人在九站之间拼出各自的一日。故事结束于站台铃响，而决定留给观众。</p>
+            <div class="show-actions">
+              <button class="act like" data-count="665">❤ 喜欢 <b>665</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="empty">没有找到匹配的传剧，试试更换关键词或切换题材筛选。</p>
+    </div>
+  </section>
+
+  <section id="feature" aria-labelledby="feature-title">
+    <div class="wrap">
+      <div class="feature">
+        <figure style="margin:0;">
+          <img src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?auto=format&fit=crop&w=900&q=70" alt="本期主推传剧《星轨回声》的拍摄现场：暮色中的星轨长曝光画面">
+        </figure>
+        <div>
+          <span class="eyebrow">本期主推</span>
+          <h2 id="feature-title">《星轨回声》：九一夜之后，谁在回应谁</h2>
+          <p>作为天美麻花星空九一传剧星系列的代表作，《星轨回声》没有依赖强情节反转，而是把叙事重心放在“回应”二字上。九个夜晚，两个人隔着一条街的灯光明灭，用星轨记录彼此的日常。第九段结束时，观众才发现两人都曾是同一场流星雨的目击者。</p>
+          <p>剧情解析团队在复盘时指出，这部传剧的情绪支点并不在结尾的揭晓，而在每段末尾那句看似随意的问候。它让观众愿意再看一遍，去确认之前忽略的细节。《星轨回声》在品牌内部被定义为“慢节奏但不散”的叙事范本。</p>
+          <div class="cta-row">
+            <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+            <button class="btn btn-ghost" style="color:var(--ink);border-color:var(--line);background:#eef1ff;" id="openAuthor">查看主创信息</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">动态与解析</span>
+        <h2 id="news-title">天美麻花星空九一传剧最新资讯</h2>
+        <p>品牌动态、拍摄进度与剧情解析长期更新于此。我们相信，一部传剧的生命周期不止首播当晚，后续的讨论与回看同样重要。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">2026.11.28</span>
+          <h3>星系列第三部进入后期</h3>
+          <p>天美麻花星空九一传剧星系列第三部《银河登记簿》已完成九段主体拍摄，正在做声音与配色统一。预计十二月下旬与观众见面，届时将同步推出逐段剧情解析。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026.11.19</span>
+          <h3>九一分幕工作坊开放报名</h3>
+          <p>品牌编剧组将在本月开设两场分幕结构工作坊，围绕“如何用一个回声段收束九段线索”展开拆解，面向有短篇故事创作经验的写作者开放。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026.11.06</span>
+          <h3>都市系列新增夜间实拍计划</h3>
+          <p>都市系列将扩大夜间实拍比例，以真实街灯与店铺灯光作为主光源。制作组表示，这样能让画面的时间感更可信，也更贴合传剧的日常气质。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026.10.24</span>
+          <h3>《一页失窃的剧本》完结回看</h3>
+          <p>该剧上线后第九段的“空台词”成为讨论焦点。解析团队整理了三条线索路径，帮助观众区分哪些细节是伏笔，哪些只是场景道具的自然出现。</p>
+        </article>
+      </div>
+
+      <div class="stats" style="margin-top:1.6rem;">
+        <div class="stat"><b>6</b><span>当前主推传剧</span></div>
+        <div class="stat"><b>9+1</b><span>标准分幕结构</span></div>
+        <div class="stat"><b>120+</b><span>剧情解析篇目</span></div>
+        <div class="stat"><b>每晚 20:00</b><span>固定更新时段</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于天美麻花星空九一传剧的问答</h2>
+        <p>如果你是第一次接触这个品牌，以下问答可以帮你快速了解传剧的观看方式、更新节奏与投稿渠道。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>天美麻花星空九一传剧的“九一”是什么意思</summary>
+          <p>“九一”指品牌特有的叙事结构：每部传剧由九个推进段加一个回声段组成。回声段不推进新情节，而是让前面出现过的细节重新被看见，使人物关系在结尾处获得情绪上的完成。</p>
+        </details>
+        <details>
+          <summary>每部传剧的更新频率是怎样的</summary>
+          <p>品牌保持每晚八点更新一部的固定节奏，更新后同步发布剧情解析。已完结的作品会保留在剧集列表中，可随时回看并参与讨论。</p>
+        </details>
+        <details>
+          <summary>如何参与天美麻花星空九一传剧的剧本投稿</summary>
+          <p>页面底部的“加入我们”提供投稿入口。投稿时请附上一段完整的九一分幕大纲，编剧组会在三周内给出修改建议或立项反馈。</p>
+        </details>
+        <details>
+          <summary>剧情解析是否会剧透核心结局</summary>
+          <p>解析内容会标注观看前置提示，未看正片的观众可先跳过结尾段分析。我们更希望解析帮助观众确认细节，而不是替观众做完判断。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">加入我们</span>
+        <h2 id="contact-title">写出你的那一部传剧</h2>
+        <p>天美麻花星空九一传剧长期寻找愿意用短篇讲完整故事的创作者。无论你擅长都市日常、星空意象还是悬疑反转，只要你的故事能在九个段落里完成一次情绪抵达，我们都愿意读一读。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>编剧投稿</h3>
+          <p>提交九一分幕大纲、人物小传与一段样稿。入选项目将进入品牌孵化流程，由编剧组与导演共同推进。</p>
+        </article>
+        <article class="card">
+          <h3>演员与表演合作</h3>
+          <p>欢迎具有舞台或短剧经验的表演者投递资料。我们重视生活化表达，也欢迎愿意在夜景实拍中工作的演员。</p>
+        </article>
+        <article class="card">
+          <h3>联合出品与场地合作</h3>
+          <p>天美麻花星空九一传剧以实景拍摄为主，欢迎剧场、老街商户与天台空间加入合作，共同完成一次场景与故事的互相成全。</p>
+        </article>
+      </div>
+      <div class="cta-row" style="margin-top:1.4rem;">
+        <button class="btn btn-primary" id="openSubmit">填写投稿入口</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>天美麻花星空九一传剧</h4>
+        <p>原创短篇传剧内容品牌，以九一分幕结构讲述都市与星空间的故事。每晚八点更新，剧情解析同步上线，欢迎每一位愿意认真讲故事的创作者。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#shows">在播传剧</a></li>
+          <li><a href="#feature">本期主推</a></li>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关关键词</h4>
+        <ul>
+          <li><a href="#shows">麻花星空传剧</a></li>
+          <li><a href="#shows">星空九一剧情解析</a></li>
+          <li><a href="#contact">原创短剧投稿</a></li>
+          <li><a href="#faq">九一分幕结构</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天美麻花星空九一传剧 · 原创内容品牌</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floats">
+  <button class="round" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">标题</h3>
+    <div id="modalBody"></div>
+    <div class="modal-actions">
+      <button class="btn btn-close" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"天美麻花星空九一传剧",
+  "alternateName":"麻花星空九一传剧",
+  "description":"天美麻花星空九一传剧是专注原创短篇传剧的内容品牌，以九一分幕结构讲述都市与星空间的故事，提供在线观看、剧情解析与创作者投稿入口。",
+  "url":"https://example.com/tianmei-mahua-xingkong-jiuyi-chuanju",
+  "sameAs":["https://example.com/tianmei-mahua-xingkong-jiuyi-chuanju/shows"],
+  "foundingDate":"2021",
+  "inLanguage":"zh-CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天美麻花星空九一传剧",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/tianmei-mahua-xingkong-jiuyi-chuanju?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  const toastEl = document.getElementById('toast');
+  let toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=>toastEl.classList.remove('show'), 2200);
+  }
+
+  /* 移动端导航折叠 */
+  const navToggle = document.getElementById('navToggle');
+  const mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    const open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  const searchInput = document.getElementById('search');
+  const chips = Array.from(document.querySelectorAll('.chip'));
+  const shows = Array.from(document.querySelectorAll('#showList .show'));
+  const resultNote = document.getElementById('resultNote');
+  const empty = document.getElementById('empty');
+  let activeCat = 'all';
+
+  function applyFilter(){
+    const q = searchInput.value.trim().toLowerCase();
+    let visible = 0;
+    shows.forEach(function(card){
+      const cat = card.dataset.cat || '';
+      const hay = ((card.dataset.key || '') + ' ' + card.textContent).toLowerCase();
+      const catOk = activeCat === 'all' || cat === activeCat;
+      const qOk = !q || hay.indexOf(q) !== -1;
+      const ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    resultNote.textContent = '共找到 ' + visible + ' 部传剧' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    empty.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeCat = btn.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      const base = parseInt(btn.dataset.count, 10);
+      const numEl = btn.querySelector('b');
+      const isOn = btn.classList.toggle('liked');
+      numEl.textContent = isOn ? base + 1 : base;
+      btn.setAttribute('aria-pressed', isOn ? 'true' : 'false');
+      toast(isOn ? '已喜欢这部传剧' : '已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      const isOn = btn.classList.toggle('is-on');
+      btn.textContent = isOn ? '★ 已收藏' : '☆ 收藏';
+      toast(isOn ? '已加入你的传剧收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    const url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); },
+        function(){ toast('请手动复制地址栏链接'); });
+    } else {
+      toast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 模态框 */
+  const modal = document.getElementById('modal');
+  const modalTitle = document.getElementById('modalTitle');
+  const modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  /* 主创信息弹窗 */
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    openModal('《星轨回声》主创信息', '<p>编剧：林见微，负责九一分幕大纲与回声段台词设计；导演：周砚舟，主张以真实夜景与长曝光完成星轨段落；摄影：许其宁，长期参与天美麻花星空九一传剧星系列的拍摄。</p><p>主创组表示，这部传剧的难点不在于拍摄技术，而在于让每一段结尾的问候都听起来像第一次说出。</p>');
+  });
+
+  /* 投稿入口弹窗 */
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal('投稿入口',
+      '<p>请简要填写以下信息，投稿内容将进入天美麻花星空九一传剧编剧组的评审队列。</p>' +
+      '<label for="fName">作者署名</label><input id="fName" type="text" placeholder="例如：南山旧影">' +
+      '<label for="fTitle">作品名称</label><input id="fTitle" type="text" placeholder="例如：天台上的第十句话">' +
+      '<label for="fBrief">九一分幕大纲（简述）</label><textarea id="fBrief" placeholder="请用三到五句话说明九个推进段与一个回声段的大致走向"></textarea>' +
+      '<div class="modal-actions"><button class="btn btn-close" id="sendSubmit">提交投稿</button></div>'
+    );
+    const send = document.getElementById('sendSubmit');
+    if(send){
+      send.addEventListener('click', function(){
+        const name = document.getElementById('fName').value.trim();
+        const title = document.getElementById('fTitle').value.trim();
+        if(!name || !title){
+          toast('请先填写作者署名与作品名称');
+          return;
+        }
+        closeModal();
+        toast('投稿已收到，编剧组将在三周内反馈');
+      });
+    }
+  });
+
+  /* 回到顶部 */
+  const toTop = document.getElementById('toTop');
+  toTop.classList.add('hidden');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.remove('hidden'); }
+    else { toTop.classList.add('hidden'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  const sections = Array.from(document.querySelectorAll('main section[id], footer[id]'));
+  const navLinks = Array.from(document.querySelectorAll('nav.mainnav a'));
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          const id = entry.target.id;
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
